@@ -1294,4 +1294,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
+<a href="https://macpip.com/apps/toktail?ref=badge">
+  <img src="https://macpip.com/badge/toktail.svg" height="58" alt="Listed on MacPip">
+</a>
 
